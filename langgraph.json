@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agentic_rag": "./main.py:build_app"
+  },
+  "env": ".env"
+}
