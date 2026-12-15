@@ -7,8 +7,9 @@ from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_qdrant import FastEmbedSparse, QdrantVectorStore, RetrievalMode
 from qdrant_client import QdrantClient, models
 
-# 3. LLM
+# 3. LLM & structured output
 from langchain_groq import ChatGroq
+from pydantic import BaseModel, Field
 
 # 4. Agent workflow graph (LangGraph)
 from langgraph.graph import END, START, StateGraph
@@ -17,7 +18,7 @@ from langgraph.graph import END, START, StateGraph
 import os
 import sys
 from pathlib import Path
-from typing import TypedDict
+from typing import Literal, TypedDict
 from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).parent
@@ -66,26 +67,29 @@ if client.count(QDRANT_COLLECTION).count == 0:
 
 retriever = vectorstore.as_retriever(search_kwargs={"k": TOP_K})
 
-State = TypedDict(
-    "State",
-    {
-        "question": str,
-        "original_question": str,
-        "needs_retrieval": bool,
-        "documents": list,
-        "generation": str,
-        "attempts": int,
-    },
-)
+class State(TypedDict):
+    question: str
+    original_question: str
+    needs_retrieval: bool
+    documents: list
+    generation: str
+    attempts: int
+
+
+class YesNo(BaseModel):
+    answer: Literal["yes", "no"] = Field(description="Reply 'yes' or 'no'")
+
+
+structured_llm = llm.with_structured_output(YesNo)
 
 
 def decide(state: State):
-    res = llm.invoke(
-        f"""Does this question need searching documents? Reply ONLY 'yes' or 'no'.
+    verdict = structured_llm.invoke(
+        f"""Does this question need searching documents? Reply 'yes' or 'no'.
 
 Question: {state['original_question']}"""
     )
-    return {"needs_retrieval": res.content.strip().lower().startswith("yes")}
+    return {"needs_retrieval": verdict.answer == "yes"}
 
 
 def answer_directly(state: State):
@@ -102,15 +106,15 @@ def retrieve(state: State):
 def grade_documents(state: State):
     relevant = []
     for doc in state["documents"]:
-        res = llm.invoke(
-            f"""Is this document relevant to the question? Reply ONLY 'yes' or 'no'.
+        verdict = structured_llm.invoke(
+            f"""Is this document relevant to the question? Reply 'yes' or 'no'.
 
 Question: {state['question']}
 
 Document:
 {doc.page_content[:2000]}"""
         )
-        if res.content.strip().lower().startswith("yes"):
+        if verdict.answer == "yes":
             relevant.append(doc)
     return {"documents": relevant}
 
