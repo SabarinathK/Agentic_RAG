@@ -1,0 +1,892 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R] /Count 15 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1727 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 1: Company Overview & Leadership) Tj
+/F1 10.5 Tf
+0 -28 Td
+(NovaPulse Technologies Inc. - Employee & Operations Handbook \(Document ID: NP-) Tj
+0 -15 Td
+(HB-2026-v4\)) Tj
+0 -21 Td
+(Founded in 2019 in Austin, Texas, NovaPulse Technologies builds real-time workflow) Tj
+0 -15 Td
+(automation, observability, and enterprise AI infrastructure. Our mission is to make) Tj
+0 -15 Td
+(distributed cloud operations reliable, auditable, and effortless for engineering teams) Tj
+0 -15 Td
+(worldwide.) Tj
+0 -21 Td
+(Executive Leadership Team:) Tj
+0 -21 Td
+(- Chief Executive Officer \(CEO\): Elena Vance \(joined 2019, former VP Engineering at) Tj
+0 -15 Td
+(CloudScale\)) Tj
+0 -21 Td
+(- Chief Technology Officer \(CTO\): Marcus Lin \(leads Platform, AI Infrastructure, and) Tj
+0 -15 Td
+(Security\)) Tj
+0 -21 Td
+(- Chief Operating Officer \(COO\): Priya Nair \(oversees Global Operations, Customer) Tj
+0 -15 Td
+(Success, and Legal\)) Tj
+0 -21 Td
+(- Chief Financial Officer \(CFO\): David Kowalski \(oversees Finance, Procurement, and) Tj
+0 -15 Td
+(Investor Relations\)) Tj
+0 -21 Td
+(Corporate Identifiers & Governance:) Tj
+0 -21 Td
+(- Legal Entity: NovaPulse Technologies Inc. \(Delaware C-Corp, Registration #DE-7482910\)) Tj
+0 -21 Td
+(- Fiscal Year: February 1 to January 31 \(Q1: Feb-Apr, Q2: May-Jul, Q3: Aug-Oct, Q4: Nov-) Tj
+0 -15 Td
+(Jan\)) Tj
+0 -21 Td
+(- Headcount: 420 full-time employees across 4 global hubs and 18 remote regions.) Tj
+0 -21 Td
+(- Core Product Suite: PulseFlow \(workflow orchestration\), PulseGuard \(security & audit\),) Tj
+0 -15 Td
+(and PulseMesh \(low-latency event bus\).) Tj
+/F1 9 Tf
+0 -300 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 1 of 15) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1573 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 2: Global Office Locations & Facilities) Tj
+/F1 10.5 Tf
+0 -28 Td
+(NovaPulse operates four physical regional hubs alongside remote work across North) Tj
+0 -15 Td
+(America, Europe, and APAC.) Tj
+0 -21 Td
+(1. Global Headquarters - Austin, USA \(Code: AUS-HQ-01\)) Tj
+0 -21 Td
+(- Address: 400 Congress Avenue, Suite 1400, Austin, TX 78701) Tj
+0 -21 Td
+(- Capacity: 220 desks, 18 conference rooms, hardware lab, and quiet wellness pods.) Tj
+0 -21 Td
+(- Reception Hours: Monday-Friday, 08:00-18:00 CST. Badge access required 24/7.) Tj
+0 -21 Td
+(2. EMEA Hub - London, UK \(Code: LON-HUB-02\)) Tj
+0 -21 Td
+(- Address: 25 Finsbury Circus, Floor 6, London EC2M 7EE, United Kingdom) Tj
+0 -21 Td
+(- Capacity: 95 desks. Houses EMEA Sales, Solutions Engineering, and Legal Compliance.) Tj
+0 -21 Td
+(3. APAC Engineering Center - Bengaluru, India \(Code: BLR-ENG-03\)) Tj
+0 -21 Td
+(- Address: Outer Ring Road, Bellandur Tech Park, Tower B, Bengaluru 560103) Tj
+0 -21 Td
+(- Capacity: 140 desks. Focuses on Distributed Systems, Search/RAG, and QA Automation.) Tj
+0 -21 Td
+(4. Japan Regional Office - Tokyo, Japan \(Code: TYO-SLS-04\)) Tj
+0 -21 Td
+(- Address: Marunouchi Building 12F, Chiyoda-ku, Tokyo 100-6312) Tj
+0 -21 Td
+(Visitor Policy \(FAC-POL-003\): All guests must pre-register 24 hours ahead in Envoy,) Tj
+0 -15 Td
+(present government photo ID, wear a temporary orange badge, and remain escorted in) Tj
+0 -15 Td
+(restricted engineering zones.) Tj
+/F1 9 Tf
+0 -363 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 2 of 15) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1716 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 3: Organizational Structure & Escalation Matrix) Tj
+/F1 10.5 Tf
+0 -28 Td
+(NovaPulse is organized into six core functional divisions, each led by a Vice President) Tj
+0 -15 Td
+(reporting to the C-Suite:) Tj
+0 -21 Td
+(- Platform & Core Engineering \(165 people\): Infrastructure, PulseFlow Engine, Data/RAG,) Tj
+0 -15 Td
+(Developer Productivity.) Tj
+0 -21 Td
+(- Security & Trust \(32 people\): AppSec, CloudSec, GRC, SOC Operations, Privacy) Tj
+0 -15 Td
+(Engineering.) Tj
+0 -21 Td
+(- Product & Design \(38 people\): Product Management, UX Research, Design Systems,) Tj
+0 -15 Td
+(Technical Documentation.) Tj
+0 -21 Td
+(- Customer Success & Support \(75 people\): Enterprise Onboarding, Technical Account) Tj
+0 -15 Td
+(Management, 24/7 Support.) Tj
+0 -21 Td
+(- Revenue & Marketing \(68 people\): Enterprise Sales, Partnerships, Solutions) Tj
+0 -15 Td
+(Architecture, Demand Gen.) Tj
+0 -21 Td
+(- People Ops, Finance & Legal \(42 people\): Recruiting, HRBP, Payroll, FP&A, Commercial) Tj
+0 -15 Td
+(Legal.) Tj
+0 -21 Td
+(Cross-Functional Escalation Matrix:) Tj
+0 -21 Td
+(- Production Outages: Page on-call primary in PagerDuty -> Escalate to Incident) Tj
+0 -15 Td
+(Commander after 15 mins.) Tj
+0 -21 Td
+(- Security Suspicions: Email security@novapulse.example or trigger Slack /sec-alert) Tj
+0 -15 Td
+(within 10 mins.) Tj
+0 -21 Td
+(- Contract / Legal Review: Submit Jira ticket in project LEG-INTAKE \(standard SLA: 2) Tj
+0 -15 Td
+(business days\).) Tj
+0 -21 Td
+(- Payroll or Benefits Issues: Open People Ops ticket in Workday Helpdesk \(response) Tj
+0 -15 Td
+(within 1 business day\).) Tj
+/F1 9 Tf
+0 -285 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 3 of 15) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 1506 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 4: Working Hours, Hybrid & Remote Work Policy) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Policy ID: HR-POL-014 \(Effective February 1, 2026\). NovaPulse supports both Hybrid Hub) Tj
+0 -15 Td
+(and Remote-First roles.) Tj
+0 -21 Td
+(Core Collaboration Hours:) Tj
+0 -21 Td
+(- All team members maintain core overlap hours from 10:00 to 15:00 in their primary) Tj
+0 -15 Td
+(team's local timezone for synchronous standups, design reviews, and pairing.) Tj
+0 -21 Td
+(- Asynchronous communication \(RFCs, Linear updates, Loom videos\) is preferred outside) Tj
+0 -15 Td
+(core hours.) Tj
+0 -21 Td
+(Hybrid Hub Schedule:) Tj
+0 -21 Td
+(- Employees living within 45 km of AUS-HQ-01, LON-HUB-02, or BLR-ENG-03 work on-site) Tj
+0 -15 Td
+(Tuesday, Wednesday, and Thursday, with Monday and Friday remote.) Tj
+0 -21 Td
+(Remote-First & Work-From-Anywhere Policy:) Tj
+0 -21 Td
+(- Approved remote employees may work up to 4 weeks per calendar year from another) Tj
+0 -15 Td
+(country or state with People Ops & Tax pre-approval submitted 21 days in advance.) Tj
+0 -21 Td
+(Home Office & Ergonomics Stipend:) Tj
+0 -21 Td
+(- Every new hire receives a one-time $1,200 USD home office setup allowance during their) Tj
+0 -15 Td
+(first 90 days \(covers ergonomic chair, standing desk, external monitor, and lighting\).) Tj
+0 -21 Td
+(- Monthly internet & coworking reimbursement: up to $100 USD/month via Expensify.) Tj
+/F1 9 Tf
+0 -381 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 4 of 15) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 1661 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 5: Paid Time Off \(PTO\), Holidays & Leave) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Policy ID: HR-POL-017. Rest and recovery are mandatory for sustainable engineering) Tj
+0 -15 Td
+(performance.) Tj
+0 -21 Td
+(Annual Paid Time Off \(PTO\):) Tj
+0 -21 Td
+(- Full-time employees receive 22 days of paid vacation per year \(accrued monthly at 1.83) Tj
+0 -15 Td
+(days/month\).) Tj
+0 -21 Td
+(- Up to 5 unused PTO days may roll over into the next fiscal year; excess days expire on) Tj
+0 -15 Td
+(January 31.) Tj
+0 -21 Td
+(- Minimum Rest Rule: Every employee must take at least one continuous 5-day block off) Tj
+0 -15 Td
+(per year.) Tj
+0 -21 Td
+(Public Holidays & Company Recharge Days:) Tj
+0 -21 Td
+(- 12 paid regional public holidays per year based on your employment country.) Tj
+0 -21 Td
+(- NovaPulse also observes 2 global Company Recharge Days \(first Friday of July and) Tj
+0 -15 Td
+(December 26\).) Tj
+0 -21 Td
+(Sick Leave & Mental Health Days:) Tj
+0 -21 Td
+(- 12 paid sick/wellness days annually, separate from PTO. No doctor's note required for) Tj
+0 -15 Td
+(absences under 3 consecutive days.) Tj
+0 -21 Td
+(Parental, Sabbatical & Special Leave:) Tj
+0 -21 Td
+(- Primary & Secondary Caregivers: 16 weeks of 100% paid parental leave within 12 months) Tj
+0 -15 Td
+(of birth or adoption.) Tj
+0 -21 Td
+(- 5-Year Sabbatical: After 5 years of continuous service, employees earn a 4-week paid) Tj
+0 -15 Td
+(sabbatical plus a $2,000 travel grant.) Tj
+0 -21 Td
+(- Bereavement Leave: 10 paid days for immediate family; 5 days for extended family.) Tj
+/F1 9 Tf
+0 -288 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 5 of 15) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 1579 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 6: Compensation, Equity & Performance Reviews) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Policy ID: HR-POL-019. NovaPulse benchmarks total compensation at the 75th percentile of) Tj
+0 -15 Td
+(regional tech markets.) Tj
+0 -21 Td
+(Job Levels & Career Ladder:) Tj
+0 -21 Td
+(- Individual Contributors: L3 \(Associate\), L4 \(Mid-Level\), L5 \(Senior\), L6 \(Staff\), L7) Tj
+0 -15 Td
+(\(Principal\), L8 \(Distinguished\).) Tj
+0 -21 Td
+(- Engineering Management: M5 \(Engineering Manager\), M6 \(Senior EM\), D7 \(Director\), VP8) Tj
+0 -15 Td
+(\(Vice President\).) Tj
+0 -21 Td
+(Annual Performance & Compensation Cycle:) Tj
+0 -21 Td
+(- Reviews occur twice yearly: Mid-Year Calibration \(August, developmental feedback\) and) Tj
+0 -15 Td
+(Annual Review \(February, merit raises + bonus + refresh equity\).) Tj
+0 -21 Td
+(Bonuses & Recognition:) Tj
+0 -21 Td
+(- Annual Company Performance Bonus: Target 10% for L3-L5, 15% for L6-L7, 20% for) Tj
+0 -15 Td
+(Directors+.) Tj
+0 -21 Td
+(- Peer Spot Bonus \(NovaStar\): Managers can award $500 to $2,500 spot bonuses for) Tj
+0 -15 Td
+(exceptional incident heroics or cross-team delivery.) Tj
+0 -21 Td
+(Equity & Employee Stock Purchase Plan \(ESPP\):) Tj
+0 -21 Td
+(- New-hire RSU/Option grants vest over 4 years: 25% cliff at Month 12, then monthly) Tj
+0 -15 Td
+(\(1/48th\) for 36 months.) Tj
+0 -21 Td
+(- ESPP allows eligible employees to purchase company shares at a 15% discount with up to) Tj
+0 -15 Td
+(10% of base salary.) Tj
+/F1 9 Tf
+0 -330 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 6 of 15) Tj
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 1529 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 7: Health Benefits, Retirement & Learning Stipends) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Policy ID: HR-POL-022. Benefits start on Day 1 of employment with no waiting period.) Tj
+0 -21 Td
+(Health, Dental & Vision Insurance:) Tj
+0 -21 Td
+(- US Employees: 100% of employee premiums and 85% of dependent premiums covered for PPO) Tj
+0 -15 Td
+(Gold and HDHP+HSA plans \(company contributes $1,500/yr to HSA for individuals, $3,000/yr) Tj
+0 -15 Td
+(for families\).) Tj
+0 -21 Td
+(- UK, India, and Japan: Comprehensive private medical coverage for employees, spouses,) Tj
+0 -15 Td
+(and children, plus annual preventive health checkups.) Tj
+0 -21 Td
+(Retirement Savings:) Tj
+0 -21 Td
+(- US 401\(k\): 100% company match on the first 5% of eligible salary contributed,) Tj
+0 -15 Td
+(immediately vested.) Tj
+0 -21 Td
+(- UK Pension: 6% employer contribution; India EPF: full statutory + voluntary top-up) Tj
+0 -15 Td
+(support.) Tj
+0 -21 Td
+(Monthly Wellness & Commuter Stipend:) Tj
+0 -21 Td
+(- $150 USD/month flexible wellness reimbursement \(gym, fitness classes, therapy,) Tj
+0 -15 Td
+(meditation apps, or transit pass\).) Tj
+0 -21 Td
+(Learning & Development \(L&D\) Budget:) Tj
+0 -21 Td
+(- $2,500 USD/year per employee for technical conferences, certifications \(AWS, CKA,) Tj
+0 -15 Td
+(CISSP\), books, and courses.) Tj
+0 -21 Td
+(- Conference attendance includes up to 4 paid training days per year outside PTO.) Tj
+/F1 9 Tf
+0 -345 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 7 of 15) Tj
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 1494 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 8: Expense Reimbursement, Travel & Procurement) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Policy ID: FIN-POL-008. All business expenses must be submitted in Expensify within 30) Tj
+0 -15 Td
+(days with itemized receipts.) Tj
+0 -21 Td
+(Travel Booking & Per Diem Rules:) Tj
+0 -21 Td
+(- Flights: Economy class for flights under 6 hours; Premium Economy permitted for) Tj
+0 -15 Td
+(flights 6+ hours with VP approval.) Tj
+0 -21 Td
+(- Lodging: Up to $250/night in standard cities and $350/night in Tier-1 cities \(San) Tj
+0 -15 Td
+(Francisco, New York, London, Tokyo\).) Tj
+0 -21 Td
+(- Meal Per Diem: Up to $75/day \($15 breakfast, $25 lunch, $35 dinner\) while traveling) Tj
+0 -15 Td
+(for business. Alcohol is excluded from standard meal claims except approved client) Tj
+0 -15 Td
+(dinners.) Tj
+0 -21 Td
+(Software & Vendor Procurement Approval Thresholds:) Tj
+0 -21 Td
+(- Under $1,000/year: Direct Manager approval.) Tj
+0 -21 Td
+(- $1,000 to $10,000/year: Department VP approval + Security Questionnaire \(SEC-INTAKE\).) Tj
+0 -21 Td
+(- $10,001 to $50,000/year: CFO + Legal Contract Review + Vendor SOC 2 verification.) Tj
+0 -21 Td
+(- Over $50,000/year: Executive Committee sign-off and competitive 3-vendor RFP.) Tj
+0 -21 Td
+(Corporate Cards \(Brex\): Issued to Managers+ and frequent travelers \(traveling 3+) Tj
+0 -15 Td
+(times/quarter\). Personal use is strictly prohibited.) Tj
+/F1 9 Tf
+0 -381 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 8 of 15) Tj
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 1542 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 9: Engineering Architecture & Code Standards) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Document ID: ENG-STD-101. NovaPulse operates a polyglot microservices and AI-agent) Tj
+0 -15 Td
+(platform hosted on AWS EKS.) Tj
+0 -21 Td
+(Approved Core Tech Stack:) Tj
+0 -21 Td
+(- Backend Services & AI Agents: Python 3.12 \(FastAPI, LangChain, LangGraph, Pydantic v2\)) Tj
+0 -15 Td
+(and Go 1.23 \(high-throughput gateways\).) Tj
+0 -21 Td
+(- Frontend Applications: TypeScript 5, React 19, Next.js, Tailwind CSS.) Tj
+0 -21 Td
+(- Datastores: PostgreSQL 16 \(transactional state\), Qdrant \(dense + sparse hybrid vector) Tj
+0 -15 Td
+(search\), Redis 7 \(caching\), Apache Kafka \(event streaming\).) Tj
+0 -21 Td
+(- Observability: OpenTelemetry, Prometheus, Grafana, and LangSmith for LLM/agent trace) Tj
+0 -15 Td
+(debugging.) Tj
+0 -21 Td
+(Code Review & Pull Request Standards:) Tj
+0 -21 Td
+(- Every production change requires a Pull Request \(PR\) linked to a Linear issue ID) Tj
+0 -15 Td
+(\(e.g., NP-1420\).) Tj
+0 -21 Td
+(- Minimum 2 approvals required for core/security repos; 1 approval for non-critical) Tj
+0 -15 Td
+(tooling.) Tj
+0 -21 Td
+(- PR Review SLA: Reviewers must respond within 24 business hours. PRs over 500 lines) Tj
+0 -15 Td
+(must be split unless auto-generated.) Tj
+0 -21 Td
+(- Test Coverage Gate: Minimum 85% unit test coverage on new backend modules; zero) Tj
+0 -15 Td
+(high/critical Snyk or Trivy vulnerabilities.) Tj
+/F1 9 Tf
+0 -351 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 9 of 15) Tj
+ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 1458 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 10: CI/CD, Release Management & Rollbacks) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Document ID: ENG-STD-105. All production deployments are automated via GitHub Actions) Tj
+0 -15 Td
+(and ArgoCD GitOps.) Tj
+0 -21 Td
+(Deployment Pipeline & Canary Strategy:) Tj
+0 -21 Td
+(- Every merge to `main` triggers build, unit/integration tests, container signing) Tj
+0 -15 Td
+(\(Cosign\), and staging deployment.) Tj
+0 -21 Td
+(- Production rollouts follow progressive canary stages: 5% traffic \(15 mins\) -> 25%) Tj
+0 -15 Td
+(traffic \(30 mins\) -> 100% traffic.) Tj
+0 -21 Td
+(- Automated canary gates abort rollout if 5xx error rate exceeds 0.5% or p99 latency) Tj
+0 -15 Td
+(degrades by > 20%.) Tj
+0 -21 Td
+(Release Windows & Change Freezes:) Tj
+0 -21 Td
+(- Standard production deploys run Monday-Thursday, 09:00-16:00 CST. Friday deploys) Tj
+0 -15 Td
+(require Staff+ sign-off.) Tj
+0 -21 Td
+(- Annual Holiday Freeze: Only SEV-1/SEV-2 hotfixes allowed from December 20 to January) Tj
+0 -15 Td
+(3.) Tj
+0 -21 Td
+(Feature Flags & Rollback SLA:) Tj
+0 -21 Td
+(- All user-facing features ship behind LaunchDarkly feature flags for instant kill-) Tj
+0 -15 Td
+(switch control without redeploying.) Tj
+0 -21 Td
+(- Rollback SLA: Teams must be able to revert any faulty deployment within 10 minutes via) Tj
+0 -15 Td
+(`argocd app rollback` or flag toggle.) Tj
+/F1 9 Tf
+0 -351 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 10 of 15) Tj
+ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 1561 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 11: Information Security & Data Classification) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Policy ID: SEC-POL-001. Security is mandatory across all engineering, support, and) Tj
+0 -15 Td
+(business workflows.) Tj
+0 -21 Td
+(Four-Tier Data Classification Standard:) Tj
+0 -21 Td
+(- Tier 1 \(Public\): Marketing pages, public docs, open-source SDKs. No encryption at rest) Tj
+0 -15 Td
+(required.) Tj
+0 -21 Td
+(- Tier 2 \(Internal\): Employee handbook, internal RFCs, sprint boards. Requires SSO) Tj
+0 -15 Td
+(authentication.) Tj
+0 -21 Td
+(- Tier 3 \(Confidential\): Customer contracts, financial forecasts, source code, non-) Tj
+0 -15 Td
+(public product roadmaps.) Tj
+0 -21 Td
+(- Tier 4 \(Restricted\): Customer PII, API keys, OAuth tokens, payment records, health) Tj
+0 -15 Td
+(data. Requires explicit RBAC + audit logging.) Tj
+0 -21 Td
+(Authentication & Key Management:) Tj
+0 -21 Td
+(- All employees must use Okta SSO + FIDO2 hardware security keys \(YubiKey\) for) Tj
+0 -15 Td
+(production, cloud, and GitHub access.) Tj
+0 -21 Td
+(- Encryption: AES-256-GCM at rest \(AWS KMS customer-managed keys\) and TLS 1.3 in) Tj
+0 -15 Td
+(transit.) Tj
+0 -21 Td
+(- Secret Rotation: Service API keys and database credentials rotate automatically every) Tj
+0 -15 Td
+(90 days via HashiCorp Vault.) Tj
+0 -21 Td
+(- Endpoint Protection: Company laptops require FileVault/BitLocker full-disk encryption,) Tj
+0 -15 Td
+(5-minute screen lock, and CrowdStrike EDR.) Tj
+/F1 9 Tf
+0 -336 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 11 of 15) Tj
+ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 1625 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 12: Incident Response & SLA Commitments) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Policy ID: SEC-POL-009 / OPS-SLA-2026. NovaPulse maintains 24/7 global on-call coverage) Tj
+0 -15 Td
+(across Austin and Bengaluru.) Tj
+0 -21 Td
+(Severity Definitions & Response SLAs:) Tj
+0 -21 Td
+(- SEV-1 \(Critical Outage / Data Breach\): Total service outage or active security breach) Tj
+0 -15 Td
+(affecting >10% of customers.) Tj
+0 -21 Td
+(  Initial Response: 15 minutes | Status Update Cadence: every 30 minutes | Target) Tj
+0 -15 Td
+(Resolution: 4 hours.) Tj
+0 -21 Td
+(- SEV-2 \(Major Degradation\): Core feature impaired or elevated latency/errors for) Tj
+0 -15 Td
+(multiple enterprise tenants.) Tj
+0 -21 Td
+(  Initial Response: 30 minutes | Status Update Cadence: every 2 hours | Target) Tj
+0 -15 Td
+(Resolution: 8 hours.) Tj
+0 -21 Td
+(- SEV-3 \(Minor Issue\): Non-critical bug with an available workaround affecting a single) Tj
+0 -15 Td
+(customer.) Tj
+0 -21 Td
+(  Initial Response: 4 business hours | Target Resolution: 24 business hours.) Tj
+0 -21 Td
+(- SEV-4 \(Low / Cosmetic\): Minor UI defect or documentation error; scheduled in normal) Tj
+0 -15 Td
+(sprint backlog.) Tj
+0 -21 Td
+(Incident Roles & Blameless Post-Mortems:) Tj
+0 -21 Td
+(- Incident Commander \(IC\) coordinates mitigation; Communications Lead updates) Tj
+0 -15 Td
+(status.novapulse.example.) Tj
+0 -21 Td
+(- Every SEV-1 and SEV-2 requires a blameless Post-Mortem published within 48 hours with) Tj
+0 -15 Td
+(tracked preventive action items.) Tj
+/F1 9 Tf
+0 -315 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 12 of 15) Tj
+ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 1432 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 13: Product Portfolio & Enterprise Pricing) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Document ID: PROD-CAT-2026. NovaPulse offers three commercial subscription plans across) Tj
+0 -15 Td
+(PulseFlow, PulseGuard, and PulseMesh.) Tj
+0 -21 Td
+(1. Starter Plan - $49 USD / active user / month \(billed annually\):) Tj
+0 -21 Td
+(- Up to 25 users, 100,000 workflow runs/month, 14-day log retention, community + email) Tj
+0 -15 Td
+(support \(8x5\).) Tj
+0 -21 Td
+(2. Growth Plan - $99 USD / active user / month \(billed annually\):) Tj
+0 -21 Td
+(- Up to 250 users, 1,000,000 workflow runs/month, 90-day log retention, SAML SSO, hybrid) Tj
+0 -15 Td
+(Qdrant RAG connectors, 99.95% uptime SLA.) Tj
+0 -21 Td
+(3. Enterprise Plan - Custom Annual Contract \(starting at $36,000/year\):) Tj
+0 -21 Td
+(- Unlimited users, dedicated single-tenant or BYOC \(Bring Your Own Cloud\) deployment,) Tj
+0 -15 Td
+(365-day immutable audit logs.) Tj
+0 -21 Td
+(- 99.99% uptime SLA backed by service credits \(10% credit if <99.99%, 25% credit if) Tj
+0 -15 Td
+(<99.9%\).) Tj
+0 -21 Td
+(- Regional Data Residency Options: US-East \(Virginia\), EU-Central \(Frankfurt\), APAC-) Tj
+0 -15 Td
+(South \(Singapore/Mumbai\), and Japan \(Tokyo\).) Tj
+0 -21 Td
+(- Dedicated Customer Success Manager \(CSM\) + 24/7 SEV-1 phone/Slack escalation channel.) Tj
+/F1 9 Tf
+0 -402 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 13 of 15) Tj
+ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+31 0 obj
+<< /Length 1476 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 14: Customer Onboarding & Account Management) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Document ID: CS-PLAY-004. Every Growth and Enterprise customer follows a structured) Tj
+0 -15 Td
+(30-day onboarding program.) Tj
+0 -21 Td
+(30-Day Enterprise Onboarding Milestones:) Tj
+0 -21 Td
+(- Days 1-5 \(Kickoff & Provisioning\): Tenant creation, Okta/Azure AD SSO setup, IP) Tj
+0 -15 Td
+(allowlisting, and KMS key exchange.) Tj
+0 -21 Td
+(- Days 6-15 \(Integrations & Data Sync\): Connect GitHub, Jira, Slack, Qdrant vector) Tj
+0 -15 Td
+(collections, and PagerDuty webhooks.) Tj
+0 -21 Td
+(- Days 16-25 \(Workflow Validation & Load Testing\): Run 3 pilot workflows in staging,) Tj
+0 -15 Td
+(verify RBAC roles, and review audit logs.) Tj
+0 -21 Td
+(- Days 26-30 \(Go-Live & Admin Handoff\): Production cutover, admin certification) Tj
+0 -15 Td
+(training, and transition to steady-state support.) Tj
+0 -21 Td
+(Account Tiering & Renewal Process:) Tj
+0 -21 Td
+(- Enterprise accounts with ARR > $50,000 receive a named CSM and Quarterly Business) Tj
+0 -15 Td
+(Reviews \(QBRs\).) Tj
+0 -21 Td
+(- Standard Support Channels: support@novapulse.example, in-app portal, and dedicated) Tj
+0 -15 Td
+(Slack Connect for Enterprise.) Tj
+0 -21 Td
+(- Renewal Policy: Auto-renewal notice sent 60 days before contract end; opt-) Tj
+0 -15 Td
+(out/downgrade window closes 30 days prior.) Tj
+/F1 9 Tf
+0 -372 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 14 of 15) Tj
+ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+33 0 obj
+<< /Length 1601 >>
+stream
+BT
+/F2 15 Tf
+54 745 Td
+(Page 15: Ethics, Compliance & Code of Conduct) Tj
+/F1 10.5 Tf
+0 -28 Td
+(Policy ID: LEG-POL-002. NovaPulse is committed to legal compliance, ethical AI use, and) Tj
+0 -15 Td
+(an inclusive workplace.) Tj
+0 -21 Td
+(Certifications & Regulatory Frameworks:) Tj
+0 -21 Td
+(- SOC 2 Type II: Audited annually with zero exceptions across Security, Availability,) Tj
+0 -15 Td
+(and Confidentiality.) Tj
+0 -21 Td
+(- ISO/IEC 27001:2022 certified information security management system.) Tj
+0 -21 Td
+(- Privacy Compliance: Full GDPR \(EU/UK\), CCPA/CPRA \(California\), and DPDP \(India\) Data) Tj
+0 -15 Td
+(Processing Agreements \(DPAs\).) Tj
+0 -21 Td
+(Responsible AI & Customer Data Usage:) Tj
+0 -21 Td
+(- Customer prompts, documents, and embeddings are NEVER used to train foundation models) Tj
+0 -15 Td
+(without explicit written opt-in.) Tj
+0 -21 Td
+(Conflicts of Interest & Anti-Bribery:) Tj
+0 -21 Td
+(- Employees must disclose outside advisory roles or equity \(>1%\) in competitors/vendors) Tj
+0 -15 Td
+(via ethics@novapulse.example.) Tj
+0 -21 Td
+(- Gifts/hospitality over $100 USD from vendors or prospects must be declined or reported) Tj
+0 -15 Td
+(to Legal.) Tj
+0 -21 Td
+(Whistleblower & Ethics Hotline:) Tj
+0 -21 Td
+(- Anonymous 24/7 reporting available via Ethics Hotline Code ETH-HOTLINE-900 or) Tj
+0 -15 Td
+(https://ethics.novapulse.example.) Tj
+0 -21 Td
+(- Strictly zero retaliation against good-faith reporting of policy, safety, or legal) Tj
+0 -15 Td
+(violations.) Tj
+/F1 9 Tf
+0 -309 Td
+(NovaPulse Technologies Inc. - Confidential Internal & RAG Sample | Page 15 of 15) Tj
+ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000213 00000 n 
+0000000283 00000 n 
+0000000358 00000 n 
+0000002137 00000 n 
+0000002273 00000 n 
+0000003898 00000 n 
+0000004034 00000 n 
+0000005802 00000 n 
+0000005939 00000 n 
+0000007498 00000 n 
+0000007636 00000 n 
+0000009350 00000 n 
+0000009488 00000 n 
+0000011120 00000 n 
+0000011258 00000 n 
+0000012840 00000 n 
+0000012978 00000 n 
+0000014525 00000 n 
+0000014663 00000 n 
+0000016258 00000 n 
+0000016396 00000 n 
+0000017907 00000 n 
+0000018045 00000 n 
+0000019659 00000 n 
+0000019797 00000 n 
+0000021475 00000 n 
+0000021613 00000 n 
+0000023098 00000 n 
+0000023236 00000 n 
+0000024765 00000 n 
+0000024903 00000 n 
+0000026557 00000 n 
+trailer
+<< /Size 35 /Root 1 0 R >>
+startxref
+26695
+%%EOF

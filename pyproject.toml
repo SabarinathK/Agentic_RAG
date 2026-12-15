@@ -5,6 +5,7 @@ description = "Agentic RAG with LangChain + LangGraph (Corrective RAG agent)"
 requires-python = ">=3.12"
 dependencies = [
     "chromadb>=1.5.9",
+    "fastembed>=0.10.0",
     "grandalf>=0.8",
     "ipykernel>=7.4.0",
     "jupyterlab>=4.6.7",
@@ -22,5 +23,4 @@ dependencies = [
     "pypdf>=7.3.1",
     "python-dotenv>=1.2.4",
     "qdrant-client>=1.15.1",
-    "rank-bm25>=0.2.2",
 ]
